@@ -1,11 +1,134 @@
 {
-  "last_updated": "2026-11-30T20:53:29.607395+00:00",
+  "last_updated": "2026-12-01T10:26:01.130264+00:00",
   "finding_count": 600,
-  "new_project_count": 66,
-  "cancellation_count": 23,
-  "sec_filing_count": 2,
-  "high_confidence_count": 123,
+  "new_project_count": 64,
+  "cancellation_count": 25,
+  "sec_filing_count": 1,
+  "high_confidence_count": 121,
   "findings": [
+    {
+      "id": "be33f28d9fde67",
+      "title": "Tennessee Valley Authority connects SpaceXSI's 1.2GW Colossus 2 data center to its grid",
+      "url": "https://www.datacenterdynamics.com/en/news/tennessee-valley-authority-connects-spacexsis-12gw-colossus-2-data-center-to-its-grid/",
+      "source": "DataCenterDynamics",
+      "source_cat": "DC Specialist",
+      "date": "2026-12-01",
+      "summary": "Will provide \"almost a gigawatt of additional power,\" claims Elon Musk",
+      "finding_type": "Statement / Update",
+      "companies": [],
+      "locations": [
+        "Tennessee"
+      ],
+      "amounts": [
+        "1.2GW"
+      ],
+      "confidence": 6,
+      "is_high_confidence": true
+    },
+    {
+      "id": "f74eda16422d72",
+      "title": "Belgium Halts Google’s AI Data Center Build After Work Continued on a Revoked Water-Cooling Permit - Hardware Busters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSExSYk14SG1PLVRFZlVRMVhLNjdFcnA4eWFIOHR5ZzI1Mnk2d01RZzgxM0pjN1ZNVlRMMlVMeEN0SldDNlVwRFdRZ2ZvTHhVOGJHOHVrcFlDZUhRaEZqU2M5ekNyR1czMHR3YS1RbEtZWm5aLWdUQW90QUQ0WUNCN0FmV1BPOGVLWDN2NmtvUHo4S0RxVHlpWjVmdS1ubzVOZGxWTXRxSndpbzB3Q1ZGRm82Rzg4MUpHSkdKVE12b3E4bEE?oc=5",
+      "source": "GNews: data center cancel pause halt",
+      "source_cat": "Cancellation",
+      "date": "2026-12-01",
+      "summary": "Belgium Halts Google’s AI Data Center Build After Work Continued on a Revoked Water-Cooling Permit &nbsp;&nbsp; Hardware Busters",
+      "finding_type": "Cancellation / Pause",
+      "companies": [
+        "Google"
+      ],
+      "locations": [
+        "Belgium"
+      ],
+      "amounts": [],
+      "confidence": 5,
+      "is_high_confidence": true
+    },
+    {
+      "id": "dab8dab6e635ad",
+      "title": "Sponsored: Data centers turn to sustainability to unlock faster delivery",
+      "url": "https://www.datacenterdynamics.com/en/product-news/data-centers-turn-to-sustainability-to-unlock-faster-delivery/",
+      "source": "DataCenterDynamics",
+      "source_cat": "DC Specialist",
+      "date": "2026-12-01",
+      "summary": "Almost half of data center respondents have increased sustainability investment in response to uncertainty, new research from Currie &amp; Brown reveals",
+      "finding_type": "Statement / Update",
+      "companies": [],
+      "locations": [],
+      "amounts": [],
+      "confidence": 3,
+      "is_high_confidence": false
+    },
+    {
+      "id": "e5f06bea768e8d",
+      "title": "Dell adds Nvidia GPU acceleration and agent access controls to its AI Data Platform",
+      "url": "https://siliconangle.com/2026/12/01/dell-adds-nvidia-gpu-acceleration-and-agent-access-controls-to-its-ai-data-platform/",
+      "source": "SiliconAngle",
+      "source_cat": "Tech Analysis",
+      "date": "2026-12-01",
+      "summary": "Dell Technologies Inc. today announced a set of new capabilities for the Dell AI Data Platform, including graphics processing unit acceleration for its data engines and a reference architecture for governing how artificial intelligence agents access enterprise data. Announced at Nvidia Corp.&#8217;s GTC DC conference in Washington, the four additions include three that bring Nvidia&#8217;s [&#8230;] \n The post  Dell adds Nvidia GPU acceleration and agent access controls to its AI Data Platform  ",
+      "finding_type": "Statement / Update",
+      "companies": [
+        "NVIDIA"
+      ],
+      "locations": [
+        "Washington"
+      ],
+      "amounts": [],
+      "confidence": 3,
+      "is_high_confidence": false
+    },
+    {
+      "id": "ba61e49a5d9242",
+      "title": "At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self-learning agents",
+      "url": "https://siliconangle.com/2026/11/30/at-reinvent-aws-accelerates-agentic-coding-with-mathematical-bug-hunting-tools-and-self-learning-agents/",
+      "source": "SiliconAngle",
+      "source_cat": "Tech Analysis",
+      "date": "2026-12-01",
+      "summary": "Artificial intelligence agents come a long way in a short space of time, but Amazon Web Services Inc. believes there’s still room for improvement. Not only should they be able to generate more code, faster, but they should also make sure their code doesn’t break, and it would be nice if they could learn from [&#8230;] \n The post  At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self-learning agents  appeared first on  SiliconANGLE .",
+      "finding_type": "Statement / Update",
+      "companies": [
+        "Amazon"
+      ],
+      "locations": [],
+      "amounts": [],
+      "confidence": 2,
+      "is_high_confidence": false
+    },
+    {
+      "id": "ce9ba26d64a5ee",
+      "title": "IBM’s watsonx Orchestrate and AWS aim to move AI agents from pilots into production",
+      "url": "https://siliconangle.com/2026/11/30/watsonx-orchestrate-ibm-s-four-pillar-ai-operating-model-awsreinvent/",
+      "source": "SiliconAngle",
+      "source_cat": "Tech Analysis",
+      "date": "2026-12-01",
+      "summary": "Enterprise AI has moved past the model race. The harder problem is running agents, legacy applications and live data as one system. Orchestration layers such as watsonx Orchestrate from International Business Machines Corp. are taking on that work as companies turn pilots into everyday operations. IBM has spent 2026 shaping what it calls an enterprise [&#8230;] \n The post  IBM&#8217;s watsonx Orchestrate and AWS aim to move AI agents from pilots into production  appeared first on  SiliconANGLE .",
+      "finding_type": "Statement / Update",
+      "companies": [
+        "Amazon"
+      ],
+      "locations": [],
+      "amounts": [],
+      "confidence": 2,
+      "is_high_confidence": false
+    },
+    {
+      "id": "2842c2427e595e",
+      "title": "AWS builds new paths from idea to app for developers",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+      "source": "Amazon AWS News",
+      "source_cat": "Company IR",
+      "date": "2026-12-01",
+      "summary": "AWS makes it easier for developers and their coding agents to go from idea to app, with the new AWS Amplify for modern web app deployment, shared Kiro Crew for teams, AWS Emulator, Lambda Web Functions, and more.",
+      "finding_type": "Statement / Update",
+      "companies": [
+        "Amazon"
+      ],
+      "locations": [],
+      "amounts": [],
+      "confidence": 2,
+      "is_high_confidence": false
+    },
     {
       "id": "877fc30d21a39c",
       "title": "Core Scientific closes $1 billion+ credit agreement",
@@ -19,6 +142,24 @@
       "locations": [],
       "amounts": [
         "$1 billion"
+      ],
+      "confidence": 6,
+      "is_high_confidence": true
+    },
+    {
+      "id": "3cce1181f1dddc",
+      "title": "AI-optimized processor startup Nuvacore to raise $200M+ in funding",
+      "url": "https://siliconangle.com/2026/11/30/ai-optimized-processor-startup-nuvacore-to-raise-200m-in-funding/",
+      "source": "SiliconAngle",
+      "source_cat": "Tech Analysis",
+      "date": "2026-11-30",
+      "summary": "Nuvacore Inc., a startup that develops central processing units for data centers, is finalizing a funding round set to be worth more than $200 million. Coatue is leading the Series A investment. Nuvacore stated today that Arm Holdings plc is expected to participate as well. According to the company, the round is expected to value [&#8230;] \n The post  AI-optimized processor startup Nuvacore to raise $200M+ in funding  appeared first on  SiliconANGLE .",
+      "finding_type": "Statement / Update",
+      "companies": [],
+      "locations": [],
+      "amounts": [
+        "$200M",
+        "$200 million"
       ],
       "confidence": 6,
       "is_high_confidence": true
@@ -137,6 +278,40 @@
       "summary": "Infrastructure investments must translate into reliable AI performance",
       "finding_type": "Statement / Update",
       "companies": [],
+      "locations": [],
+      "amounts": [],
+      "confidence": 3,
+      "is_high_confidence": false
+    },
+    {
+      "id": "f6c49844ad659f",
+      "title": "Cisco launches Splunk SecOps on AWS with AI agents that work alongside human analysts",
+      "url": "https://siliconangle.com/2026/11/30/cisco-launches-splunk-secops-on-aws-with-ai-agents-that-work-alongside-human-analysts/",
+      "source": "SiliconAngle",
+      "source_cat": "Tech Analysis",
+      "date": "2026-11-30",
+      "summary": "Networking and security giant Cisco Systems Inc. today announced Splunk SecOps on AWS, a security operations offering developed with Amazon Web Services Inc. that puts artificial intelligence agents to work alongside human analysts. The new solution is aimed at organizations of various sizes that want enterprise-grade defenses inside their existing AWS environment. Cisco argues that [&#8230;] \n The post  Cisco launches Splunk SecOps on AWS with AI agents that work alongside human analysts  appea",
+      "finding_type": "Statement / Update",
+      "companies": [
+        "Amazon"
+      ],
+      "locations": [],
+      "amounts": [],
+      "confidence": 3,
+      "is_high_confidence": false
+    },
+    {
+      "id": "3401053ad29366",
+      "title": "Dario Amodei outlines AI policy suggestions, Anthropic’s internal safety efforts",
+      "url": "https://siliconangle.com/2026/11/30/dario-amodei-outlines-ai-policy-suggestions-anthropics-internal-safety-efforts/",
+      "source": "SiliconAngle",
+      "source_cat": "Tech Analysis",
+      "date": "2026-11-30",
+      "summary": "Anthropic PBC Chief Executive Dario Amodei today published a set of suggestions on how policymakers can address artificial intelligence risks. He outlined the recommendations in a lengthy essay that also covered the company’s internal safety efforts. According to Amodei, Anthropic has paused the development of its next frontier model to address potential safety risks. A [&#8230;] \n The post  Dario Amodei outlines AI policy suggestions, Anthropic’s internal safety efforts  appeared first on  Sili",
+      "finding_type": "Cancellation / Pause",
+      "companies": [
+        "Anthropic"
+      ],
       "locations": [],
       "amounts": [],
       "confidence": 3,
@@ -285,21 +460,6 @@
       "locations": [
         "India"
       ],
-      "amounts": [],
-      "confidence": 2,
-      "is_high_confidence": false
-    },
-    {
-      "id": "00cede6f2a19fe",
-      "title": "SK ecoplant and Hyosung Heavy Industries sign MoU to develop power systems for AI data centers",
-      "url": "https://www.datacenterdynamics.com/en/news/south-koreas/",
-      "source": "DataCenterDynamics",
-      "source_cat": "DC Specialist",
-      "date": "2026-11-30",
-      "summary": "Will cover 800VDC distribution technologies",
-      "finding_type": "Statement / Update",
-      "companies": [],
-      "locations": [],
       "amounts": [],
       "confidence": 2,
       "is_high_confidence": false
@@ -494,6 +654,51 @@
       "is_high_confidence": false
     },
     {
+      "id": "00cede6f2a19fe",
+      "title": "SK ecoplant and Hyosung Heavy Industries sign MoU to develop power systems for AI data centers",
+      "url": "https://www.datacenterdynamics.com/en/news/south-koreas/",
+      "source": "DataCenterDynamics",
+      "source_cat": "DC Specialist",
+      "date": "2026-11-30",
+      "summary": "Will cover 800VDC distribution technologies",
+      "finding_type": "Statement / Update",
+      "companies": [],
+      "locations": [],
+      "amounts": [],
+      "confidence": 2,
+      "is_high_confidence": false
+    },
+    {
+      "id": "a24dd882c11dff",
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "source": "Ars Technica",
+      "source_cat": "Tech News",
+      "date": "2026-11-30",
+      "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+      "finding_type": "Statement / Update",
+      "companies": [],
+      "locations": [],
+      "amounts": [],
+      "confidence": 0,
+      "is_high_confidence": false
+    },
+    {
+      "id": "4afc82f33b080e",
+      "title": "Apple launches its first (RED) products in three years",
+      "url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+      "source": "Ars Technica",
+      "source_cat": "Tech News",
+      "date": "2026-11-30",
+      "summary": "(RED) Apple products return for World AIDS day.",
+      "finding_type": "Statement / Update",
+      "companies": [],
+      "locations": [],
+      "amounts": [],
+      "confidence": 0,
+      "is_high_confidence": false
+    },
+    {
       "id": "4637707e8fbeaf",
       "title": "AI data center developer Lian plans $500m IPO in London, UK",
       "url": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
@@ -598,8 +803,8 @@
       "companies": [],
       "locations": [],
       "amounts": [
-        "$11.2 Billion",
-        "1.2GW"
+        "1.2GW",
+        "$11.2 Billion"
       ],
       "confidence": 6,
       "is_high_confidence": true
@@ -939,23 +1144,6 @@
       "is_high_confidence": false
     },
     {
-      "id": "6549191ca888bf",
-      "title": "UK rejects 40,000-signature petition for national AI data center consultation - MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQajQxOEo1YjRqTHpNUTR6UXlzTi1yYjhiLWFQVTgtVW5YMkxxR2tTdndvazdDT3BZdFB1ejViZUU0ZF94MmNFY3ZCbEFSdkJkclROQW52U1prZjV2MG4yX2RZMzNHVHpRaHphclp2MTQyWHFILVNLOVJmSHg3cENjQmVGdld1WVY3b01QalF1dUlQZDBhTld1Y2toODMzdw?oc=5",
-      "source": "GNews: data center cancel pause halt",
-      "source_cat": "Cancellation",
-      "date": "2026-11-27",
-      "summary": "UK rejects 40,000-signature petition for national AI data center consultation &nbsp;&nbsp; MLQ.ai",
-      "finding_type": "Statement / Update",
-      "companies": [],
-      "locations": [
-        "UK"
-      ],
-      "amounts": [],
-      "confidence": 2,
-      "is_high_confidence": false
-    },
-    {
       "id": "316f08b6fa88d2",
       "title": "Hackers reportedly breach key US Air Force cloud platform",
       "url": "https://siliconangle.com/2026/11/27/hackers-reportedly-breach-key-us-air-force-cloud-platform/",
@@ -1004,6 +1192,23 @@
       ],
       "locations": [
         "India"
+      ],
+      "amounts": [],
+      "confidence": 2,
+      "is_high_confidence": false
+    },
+    {
+      "id": "6549191ca888bf",
+      "title": "UK rejects 40,000-signature petition for national AI data center consultation - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQajQxOEo1YjRqTHpNUTR6UXlzTi1yYjhiLWFQVTgtVW5YMkxxR2tTdndvazdDT3BZdFB1ejViZUU0ZF94MmNFY3ZCbEFSdkJkclROQW52U1prZjV2MG4yX2RZMzNHVHpRaHphclp2MTQyWHFILVNLOVJmSHg3cENjQmVGdld1WVY3b01QalF1dUlQZDBhTld1Y2toODMzdw?oc=5",
+      "source": "GNews: data center cancel pause halt",
+      "source_cat": "Cancellation",
+      "date": "2026-11-27",
+      "summary": "UK rejects 40,000-signature petition for national AI data center consultation &nbsp;&nbsp; MLQ.ai",
+      "finding_type": "Statement / Update",
+      "companies": [],
+      "locations": [
+        "UK"
       ],
       "amounts": [],
       "confidence": 2,
@@ -1304,6 +1509,23 @@
       "is_high_confidence": false
     },
     {
+      "id": "eebd8b97989b1f",
+      "title": "15 years of investing in Colombia’s talent and future",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/15-years-investing-colombia-talent-future/",
+      "source": "Google Blog",
+      "source_cat": "Company IR",
+      "date": "2026-11-26",
+      "summary": "An illustration of Colombia with 'Google' written in front of it",
+      "finding_type": "Statement / Update",
+      "companies": [
+        "Google"
+      ],
+      "locations": [],
+      "amounts": [],
+      "confidence": 3,
+      "is_high_confidence": false
+    },
+    {
       "id": "8c0bd72ba4a57c",
       "title": "Report sheds light on China ties of some US-based Nvidia partners",
       "url": "https://siliconangle.com/2026/11/26/report-sheds-light-on-china-ties-of-some-us-based-nvidia-partners/",
@@ -1318,23 +1540,6 @@
       "locations": [
         "Washington"
       ],
-      "amounts": [],
-      "confidence": 3,
-      "is_high_confidence": false
-    },
-    {
-      "id": "eebd8b97989b1f",
-      "title": "15 years of investing in Colombia’s talent and future",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/15-years-investing-colombia-talent-future/",
-      "source": "Google Blog",
-      "source_cat": "Company IR",
-      "date": "2026-11-26",
-      "summary": "An illustration of Colombia with 'Google' written in front of it",
-      "finding_type": "Statement / Update",
-      "companies": [
-        "Google"
-      ],
-      "locations": [],
       "amounts": [],
       "confidence": 3,
       "is_high_confidence": false
@@ -10033,214 +10238,6 @@
       "amounts": [],
       "confidence": 2,
       "is_high_confidence": false
-    },
-    {
-      "id": "eba4fb0550a847",
-      "title": "Fluidstack begins construction of 99-acre data center campus in Wythe County, Virginia",
-      "url": "https://www.datacenterdynamics.com/en/news/fluidstack-begins-construction-of-99-acre-data-center-campus-in-wythe-county-virginia/",
-      "source": "DataCenterDynamics",
-      "source_cat": "DC Specialist",
-      "date": "2026-11-10",
-      "summary": "Set for land on Progress Park",
-      "finding_type": "Statement / Update",
-      "companies": [],
-      "locations": [
-        "Virginia"
-      ],
-      "amounts": [],
-      "confidence": 2,
-      "is_high_confidence": false
-    },
-    {
-      "id": "1ea9ce1bdf8a5d",
-      "title": "Colt breaks ground on data center in Berlin, Germany",
-      "url": "https://www.datacenterdynamics.com/en/news/colt-breaks-ground-on-data-center-in-berlin-germany/",
-      "source": "DataCenterDynamics",
-      "source_cat": "DC Specialist",
-      "date": "2026-11-10",
-      "summary": "Berlin 1 due live in 2028",
-      "finding_type": "Statement / Update",
-      "companies": [],
-      "locations": [
-        "Germany"
-      ],
-      "amounts": [],
-      "confidence": 2,
-      "is_high_confidence": false
-    },
-    {
-      "id": "a6883ec6c850eb",
-      "title": "Nvidia shareholders file class action lawsuit against chip giant and its CEO Jensen Huang following fall-out from Chinese spy allegations",
-      "url": "https://www.datacenterdynamics.com/en/news/nvidia-shareholders-file-class-action-lawsuit-against-chip-giant-and-its-ceo-jensen-huang-following-fall-out-from-chinese-spy-allegations/",
-      "source": "DataCenterDynamics",
-      "source_cat": "DC Specialist",
-      "date": "2026-11-10",
-      "summary": "Defendants claim the company and its chief exec misled shareholders by not disclosing Huang’s relationship with accused spy",
-      "finding_type": "Statement / Update",
-      "companies": [
-        "Amazon",
-        "NVIDIA"
-      ],
-      "locations": [],
-      "amounts": [],
-      "confidence": 2,
-      "is_high_confidence": false
-    },
-    {
-      "id": "7bac327a6e85c6",
-      "title": "Equinix launches SG6 data center in Singapore",
-      "url": "https://www.datacenterdynamics.com/en/news/equinix-launches-sg6-data-center-in-singapore/",
-      "source": "DataCenterDynamics",
-      "source_cat": "DC Specialist",
-      "date": "2026-11-10",
-      "summary": "Company launches new facility following relaxing of moratorium",
-      "finding_type": "Statement / Update",
-      "companies": [],
-      "locations": [
-        "Singapore"
-      ],
-      "amounts": [],
-      "confidence": 2,
-      "is_high_confidence": false
-    },
-    {
-      "id": "1419b9ea6f5f51",
-      "title": "Vertiv partners with Infineon to scale power semiconductors for AI data centers",
-      "url": "https://www.datacenterdynamics.com/en/news/vertiv-partners-with-infineon-to-scale-power-semiconductors-for-ai-data-centers/",
-      "source": "DataCenterDynamics",
-      "source_cat": "DC Specialist",
-      "date": "2026-11-10",
-      "summary": "Inks three-year strategic agreement",
-      "finding_type": "Statement / Update",
-      "companies": [],
-      "locations": [],
-      "amounts": [],
-      "confidence": 2,
-      "is_high_confidence": false
-    },
-    {
-      "id": "7f43cc6390cd52",
-      "title": "Quanta's C.C. Liang: U.S. AI Infrastructure Investment Won't Stop; Taiwan Supply Chain Advantage Hard to Dislodge - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rZmVlV002UWI0NDZxRU4yZURJM2lfLXEyMnFaUU12S1RLM1BJWmgzVV9sTHRzRG1adjJ2UDRUbkhHRTVoLUpwbG15YWExR0w3RUo1eExOUUxwM3BqMDdlVTl1RUd3bXJyN1VIUVRjRlc2QXJaRGc?oc=5",
-      "source": "GNews: data center cancel pause halt",
-      "source_cat": "Cancellation",
-      "date": "2026-11-10",
-      "summary": "Quanta's C.C. Liang: U.S. AI Infrastructure Investment Won't Stop; Taiwan Supply Chain Advantage Hard to Dislodge &nbsp;&nbsp; BigGo Finance",
-      "finding_type": "Statement / Update",
-      "companies": [],
-      "locations": [],
-      "amounts": [],
-      "confidence": 1,
-      "is_high_confidence": false
-    },
-    {
-      "id": "8d7b7678138b89",
-      "title": "Review: Apple's M6 MacBook Pro is good, but it's missing all the exciting stuff",
-      "url": "https://arstechnica.com/gadgets/2026/11/review-apples-1999-m6-macbook-pro-feels-stuck-in-the-middle/",
-      "source": "Ars Technica",
-      "source_cat": "Tech News",
-      "date": "2026-11-10",
-      "summary": "Per usual, the basic MacBook Pro lags behind the flagships where it counts.",
-      "finding_type": "Statement / Update",
-      "companies": [],
-      "locations": [],
-      "amounts": [],
-      "confidence": 0,
-      "is_high_confidence": false
-    },
-    {
-      "id": "8bbe28f4e2816a",
-      "title": "Google Announces Its First Wyoming Data Center with $17B Investment and Power Partnerships - ConstructConnect News",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWHR5SFZ0YzFNeFFkb2Ytc2dUYmdtYzNDQ3AwcG9lLWMxQVJIeW9JYjN3aDVQSmRRNHFjYkNuTzRZTEtwMG5PdGtMVF82Q3MxQlJ4T2U5WUNvYUlQT2dlYWd0RXpseFZTbHlPY0VOLUFFZWFtMjk1dk81MGFMN2V0SzdtVkN3ckxoT2RjTGVxdGJfZGYxOWhpT3ZLdzZ3Mm9XM2dVLVN4VTBCeTFFN0xPZGNrdF9yZEVXQlVPa0dzb3fSAdABQVVfeXFMTWtiTUdpSjFDZDl5cnhpQ21MYjFlZkt4YUdMWG5ERm84RlZlVlhzQWRFN0pSSHc0eVZ0T2NNRXhZMDdkMU5QSWM0QjN6SEVFZW1YQ0o3Z1BDNWxfVDZWSFZHVmJCcG9JeTN0eGxLSVBUTnotcjhCNlNlMmNJYmpGN05nSUxyTjRKcXRQSTBEWVpUUV80SFVJOXNCeDNBSVVCX3VBUWViTkNodWNwVWZuUUVjbmxnRTBGUXZnTlEzZzkyV2NtVmNaNlpQTllWaGpncQ?oc=5",
-      "source": "GNews: data center announce invest",
-      "source_cat": "Announcement",
-      "date": "2026-11-09",
-      "summary": "Google Announces Its First Wyoming Data Center with $17B Investment and Power Partnerships &nbsp;&nbsp; ConstructConnect News",
-      "finding_type": "New Project",
-      "companies": [
-        "Google"
-      ],
-      "locations": [
-        "Wyoming"
-      ],
-      "amounts": [
-        "$17B"
-      ],
-      "confidence": 8,
-      "is_high_confidence": true
-    },
-    {
-      "id": "09e00146a4f155",
-      "title": "SEC 8-K: Unknown filer",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=&type=8-K&dateb=&owner=include&count=10",
-      "source": "SEC EDGAR (official filing)",
-      "source_cat": "SEC Filing",
-      "date": "2026-11-09",
-      "summary": "Official 8-K filing by Unknown filer. Period: .",
-      "finding_type": "SEC Filing",
-      "companies": [],
-      "locations": [],
-      "amounts": [],
-      "confidence": 7,
-      "is_high_confidence": true
-    },
-    {
-      "id": "c90cfddcf399a1",
-      "title": "Anthropic signs $3.4bn gas generator deal to support 1.7GW of data center power",
-      "url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-34bn-gas-generator-deal-to-support-17gw-of-data-center-power/",
-      "source": "DataCenterDynamics",
-      "source_cat": "DC Specialist",
-      "date": "2026-11-09",
-      "summary": "Takes over OnePWR order of Caterpillar gen-sets",
-      "finding_type": "Statement / Update",
-      "companies": [
-        "Anthropic"
-      ],
-      "locations": [],
-      "amounts": [
-        "1.7GW"
-      ],
-      "confidence": 7,
-      "is_high_confidence": true
-    },
-    {
-      "id": "012a979a551678",
-      "title": "Alphabet’s Wing to invest $125M in new delivery drone factory",
-      "url": "https://siliconangle.com/2026/11/09/alphabets-wing-to-invest-125m-in-new-delivery-drone-factory/",
-      "source": "SiliconAngle",
-      "source_cat": "Tech Analysis",
-      "date": "2026-11-09",
-      "summary": "Wing Aviation LLC today announced plans to spend $125 million on the construction of a new delivery drone factory.  The initiative is part of a broader investment that also encompasses the Alphabet Inc. unit’s research and development teams in California. Additionally, Wing stated that it plans to invest in the communities where it operates. It [&#8230;] \n The post  Alphabet’s Wing to invest $125M in new delivery drone factory  appeared first on  SiliconANGLE .",
-      "finding_type": "New Project",
-      "companies": [
-        "Google"
-      ],
-      "locations": [
-        "California"
-      ],
-      "amounts": [
-        "$125 million",
-        "$125M"
-      ],
-      "confidence": 6,
-      "is_high_confidence": true
-    },
-    {
-      "id": "535998a95fc8a4",
-      "title": "On theCUBE Pod: Blue wave sends AI stock plunging",
-      "url": "https://siliconangle.com/2026/11/09/midterms-ai-data-centers-thecubepod/",
-      "source": "SiliconAngle",
-      "source_cat": "Tech Analysis",
-      "date": "2026-11-09",
-      "summary": "The very blue results of last week’s midterms have sent technology investors into a tailspin. With many successful candidates running on platforms opposing data centers and calling for greater restrictions on artificial intelligence, investors anticipate a slowdown in AI spending. Tech stocks fell, with a collective loss of $2.5 trillion in market cap, and the [&#8230;] \n The post  On theCUBE Pod: Blue wave sends AI stock plunging  appeared first on  SiliconANGLE .",
-      "finding_type": "Statement / Update",
-      "companies": [],
-      "locations": [],
-      "amounts": [
-        "$2.5 trillion"
-      ],
-      "confidence": 6,
-      "is_high_confidence": true
     }
   ]
 }
