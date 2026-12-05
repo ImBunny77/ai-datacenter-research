@@ -1,11 +1,30 @@
 {
-  "last_updated": "2026-12-05T12:59:32.931164+00:00",
+  "last_updated": "2026-12-05T21:44:49.298149+00:00",
   "finding_count": 600,
   "new_project_count": 85,
   "cancellation_count": 20,
   "sec_filing_count": 1,
   "high_confidence_count": 139,
   "findings": [
+    {
+      "id": "01835a3d8dd953",
+      "title": "Google announces $17 billion Columbia County data center investment - WFXG",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaTlpZE1lU2tQVUxmSnFweHpBVkYzT0FVdlVBeVY0YWhUM1Q1QzN0UnItaWJIN3A1VzBxY0hfUnFYUkZCWnk2TWI5eVpnWmRxZmk0TUJiSmxuOEpncHFDSmltd0p5RkFmYlJTTU9LUTFsbzNjODQzVzF4YXdUWWxrdmJ4X0wyc0xmTFo3TmtwT2M1b0cyYlZLSUg0dDk0dWo5Ni1rX3VVenRXZW5RZVBBcXQxSUpIYmtQQUFteVY5ZDhWWXp6eHUxMHFFUTBsTGRPQjNMbmxaY2J6NnNWMHFoUA?oc=5",
+      "source": "GNews: data center announce invest",
+      "source_cat": "Announcement",
+      "date": "2026-12-05",
+      "summary": "Google announces $17 billion Columbia County data center investment &nbsp;&nbsp; WFXG",
+      "finding_type": "New Project",
+      "companies": [
+        "Google"
+      ],
+      "locations": [],
+      "amounts": [
+        "$17 billion"
+      ],
+      "confidence": 9,
+      "is_high_confidence": true
+    },
     {
       "id": "25ca39004ea5cc",
       "title": "TSMC to invest $100B more in US chip infrastructure",
@@ -20,8 +39,8 @@
         "Phoenix"
       ],
       "amounts": [
-        "$100 billion",
-        "$100B"
+        "$100B",
+        "$100 billion"
       ],
       "confidence": 5,
       "is_high_confidence": true
@@ -47,6 +66,38 @@
       "is_high_confidence": true
     },
     {
+      "id": "485df65a2ef76a",
+      "title": "Sponsored: Thermal triage: Not every watt needs intensive care",
+      "url": "https://www.datacenterdynamics.com/en/opinions/thermal-triage-not-every-watt-needs-intensive-care/",
+      "source": "DataCenterDynamics",
+      "source_cat": "DC Specialist",
+      "date": "2026-12-05",
+      "summary": "AI data centers produce varied heat grades. Using one facility water loop and setpoint wastes compressor energy and power, like admitting every ER patient to the ICU wastes critical care",
+      "finding_type": "Statement / Update",
+      "companies": [],
+      "locations": [],
+      "amounts": [],
+      "confidence": 2,
+      "is_high_confidence": false
+    },
+    {
+      "id": "2cf964bb2a64e6",
+      "title": "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan",
+      "url": "https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan/",
+      "source": "DataCenterDynamics",
+      "source_cat": "DC Specialist",
+      "date": "2026-12-05",
+      "summary": "Companies targeting paper mill in Ehime, following similar GetWorks deal in Kushiro",
+      "finding_type": "Statement / Update",
+      "companies": [],
+      "locations": [
+        "Japan"
+      ],
+      "amounts": [],
+      "confidence": 2,
+      "is_high_confidence": false
+    },
+    {
       "id": "443473b70d3b12",
       "title": "Sponsored: The progression of power",
       "url": "https://www.datacenterdynamics.com/en/marketwatch/the-progression-of-power/",
@@ -56,6 +107,40 @@
       "summary": "How AI and high-density workloads are catalyzing an evolution in data center power distribution",
       "finding_type": "Statement / Update",
       "companies": [],
+      "locations": [],
+      "amounts": [],
+      "confidence": 2,
+      "is_high_confidence": false
+    },
+    {
+      "id": "615a9af6143a18",
+      "title": "AWS and the economics of expertise",
+      "url": "https://siliconangle.com/2026/12/05/aws-and-the-economics-of-expertise/",
+      "source": "SiliconAngle",
+      "source_cat": "Tech Analysis",
+      "date": "2026-12-05",
+      "summary": "Artificial intelligence agents are a new kind of computing element – adaptive where traditional applications are deterministic. They already deliver value for self-contained tasks. But deploying them across the complex, cross-functional work that defines a firm’s management activities requires shared infrastructure that doesn’t yet exist. &#8211; George Gilbert Coming out of re:Invent 2026, we believe [&#8230;] \n The post  AWS and the economics of expertise  appeared first on  SiliconANGLE .",
+      "finding_type": "Statement / Update",
+      "companies": [
+        "Amazon"
+      ],
+      "locations": [],
+      "amounts": [],
+      "confidence": 2,
+      "is_high_confidence": false
+    },
+    {
+      "id": "0e29fe548f9f4f",
+      "title": "Cloud 2.0 builds AI primitives as agents become developers",
+      "url": "https://siliconangle.com/2026/12/05/cloud-2-builds-ai-primitives-agents-become-developers-awsreinvent/",
+      "source": "SiliconAngle",
+      "source_cat": "Tech Analysis",
+      "date": "2026-12-05",
+      "summary": "The arrival of cloud 2.0 is following the script of the first public cloud era, with developers driving adoption, security acting as the gating issue and a new class of startups building on top of Amazon Web Services Inc. But this time, the timeline is compressed, and many of the developers aren&#8217;t human — they&#8217;re [&#8230;] \n The post  Cloud 2.0 builds AI primitives as agents become developers  appeared first on  SiliconANGLE .",
+      "finding_type": "Statement / Update",
+      "companies": [
+        "Amazon"
+      ],
       "locations": [],
       "amounts": [],
       "confidence": 2,
@@ -349,21 +434,6 @@
       "is_high_confidence": false
     },
     {
-      "id": "5d2c0cd46bf68c",
-      "title": "AMD appoints Ampere’s Jeff Wittich to lead its data center GPU Business",
-      "url": "https://www.datacenterdynamics.com/en/news/amd-appoints-amperes-jeff-wittich-to-lead-its-data-center-gpu-business/",
-      "source": "DataCenterDynamics",
-      "source_cat": "DC Specialist",
-      "date": "2026-12-04",
-      "summary": "New role will see Wittich drive AMD Instinct roadmap",
-      "finding_type": "Statement / Update",
-      "companies": [],
-      "locations": [],
-      "amounts": [],
-      "confidence": 2,
-      "is_high_confidence": false
-    },
-    {
       "id": "dfd50cd6362b6e",
       "title": "AWS re:Invent takeaways: Provable security could unlock enterprise agents",
       "url": "https://siliconangle.com/2026/12/04/aws-re-invent-takeaways-provable-security-could-unlock-agents-awsreinvent/",
@@ -606,6 +676,21 @@
       "is_high_confidence": false
     },
     {
+      "id": "5d2c0cd46bf68c",
+      "title": "AMD appoints Ampere’s Jeff Wittich to lead its data center GPU Business",
+      "url": "https://www.datacenterdynamics.com/en/news/amd-appoints-amperes-jeff-wittich-to-lead-its-data-center-gpu-business/",
+      "source": "DataCenterDynamics",
+      "source_cat": "DC Specialist",
+      "date": "2026-12-04",
+      "summary": "New role will see Wittich drive AMD Instinct roadmap",
+      "finding_type": "Statement / Update",
+      "companies": [],
+      "locations": [],
+      "amounts": [],
+      "confidence": 2,
+      "is_high_confidence": false
+    },
+    {
       "id": "eb5efd755d00b4",
       "title": "Nvidia CEO Jensen Huang denies intentional wrongdoing during three-hour Congressional grilling",
       "url": "https://www.datacenterdynamics.com/en/news/nvidia-ceo-jensen-huang-denies-intentional-wrongdoing-during-three-hour-congressional-grilling/",
@@ -758,27 +843,6 @@
       "is_high_confidence": true
     },
     {
-      "id": "bd62d1ecbe5d81",
-      "title": "Meta to Build C$13 Billion Alberta Data Center, its First in Canada - EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeHpJcTRfS0hLbWRWNWpadFdJOHZBaFNyUTdaUkh5ZFRSN25wTGRwNHBRZXRwVHBXR3ZQRHhWZXJ5MjNVRG5nZzU4bE1wc2RlRWhPdF9BdkNtbk9NTFNveXRvNTNoaHJheFV5SG5LQlM1Vzg3M1VWZVFYUGFiLVp4eWYxaVctcHkzdGxRREpDTnJrQnNLcC1XQlllQkc?oc=5",
-      "source": "GNews: data center announce invest",
-      "source_cat": "Announcement",
-      "date": "2026-12-03",
-      "summary": "Meta to Build C$13 Billion Alberta Data Center, its First in Canada &nbsp;&nbsp; EnergyNow.com",
-      "finding_type": "New Project",
-      "companies": [
-        "Meta"
-      ],
-      "locations": [
-        "Canada"
-      ],
-      "amounts": [
-        "$13 Billion"
-      ],
-      "confidence": 8,
-      "is_high_confidence": true
-    },
-    {
       "id": "a1e99f2533d299",
       "title": "After announcing $17 billion to build its first data center in Wyoming, Google to spend another $17 billi - The Times of India",
       "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQdHg0LXhkQkROQ0xXSURuVWNweUI0Z29Ba2N5TnV0REFfRDYwZUkyeXJYOWg5eXNjS2pHYmFzOUlsd01KWGJqOGZ2NEpsaWwyUExESnFkNEhvSkdyS1ZMLS1lWlBBcTNQTWlMVDlnRm1RTUR6dzhxX1NsWExxdl9YWTVsQTc4bC1lRnZnT1MzWFE5dkp1c3NiT1RxczlySFFEUmt2QzJYS3FhVUxSNzl3aEo5cDFILWJfOWdGSGw3ZkJfV3FPODZZRnNrUWlwdWpDc1hQTEt6ZlRIM0xFSjY3RThwQkEzaS1xb0JRLW1tSVluRkdJX2hGQ3dCQWNVZ1lMdGpISGpxUVJxd1lJWFpURXE5eUF1MTFQZXAyeGxvUFE3R3JVYS1XOWg3WGctUnY5ZjhfS3o1a2VOTXg5UExmd0dwONIByAJBVV95cUxOVl9YYnlsRnZLNl9GV1pkVkZ1Y1JZM3ZFNWV5UTRFUnRsZ2RSYUNNb3FzUXk0ZDAySmdHTjItVFNyell4TEY0ZnI4R2tVYzB6bEVCMkYtZHZ6TmFGTnctZjhKLTNRNGRrT3R4aGN3dl9oWkptZHlDT3AybElUQ2RGWXVNck8ybTdUVXBMcjZ4a2U1eWJlcU9aSUZKazBfbGFuWjloUWRSdk5aNWtfNkN5cHFPSzRJN2w3VE5VWXRGc2xxRFJRWmpFWGxtQmkxTThVU0ctMHo1QWJNN0ppeWRDY1BfYm5ub1VnQnhZQjNsMjlkejBkLUdNYWZOdTRMMFY2XzRMQlFEZUp5YlNVYW1sNEpyRmFHeWVlbmZuUXpnazB0R054RHk4emtZa0Q0RnBPeGZnM2lESFlTbi1vcmdKOWlUemJ5WlRz?oc=5",
@@ -796,6 +860,27 @@
       ],
       "amounts": [
         "$17 billion"
+      ],
+      "confidence": 8,
+      "is_high_confidence": true
+    },
+    {
+      "id": "bd62d1ecbe5d81",
+      "title": "Meta to Build C$13 Billion Alberta Data Center, its First in Canada - EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeHpJcTRfS0hLbWRWNWpadFdJOHZBaFNyUTdaUkh5ZFRSN25wTGRwNHBRZXRwVHBXR3ZQRHhWZXJ5MjNVRG5nZzU4bE1wc2RlRWhPdF9BdkNtbk9NTFNveXRvNTNoaHJheFV5SG5LQlM1Vzg3M1VWZVFYUGFiLVp4eWYxaVctcHkzdGxRREpDTnJrQnNLcC1XQlllQkc?oc=5",
+      "source": "GNews: data center announce invest",
+      "source_cat": "Announcement",
+      "date": "2026-12-03",
+      "summary": "Meta to Build C$13 Billion Alberta Data Center, its First in Canada &nbsp;&nbsp; EnergyNow.com",
+      "finding_type": "New Project",
+      "companies": [
+        "Meta"
+      ],
+      "locations": [
+        "Canada"
+      ],
+      "amounts": [
+        "$13 Billion"
       ],
       "confidence": 8,
       "is_high_confidence": true
@@ -1211,23 +1296,6 @@
       "is_high_confidence": false
     },
     {
-      "id": "022a9ed55acb0b",
-      "title": "Google gives Googlebook OS some much-needed attention in big December update",
-      "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
-      "source": "Ars Technica",
-      "source_cat": "Tech News",
-      "date": "2026-12-03",
-      "summary": "Google is addressing several notable pain points in its new laptop OS.",
-      "finding_type": "Statement / Update",
-      "companies": [
-        "Google"
-      ],
-      "locations": [],
-      "amounts": [],
-      "confidence": 2,
-      "is_high_confidence": false
-    },
-    {
       "id": "7178f7b6c91acb",
       "title": "Googlebook’s December update makes organizing, multitasking, and gaming easier.",
       "url": "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/",
@@ -1272,6 +1340,23 @@
       "finding_type": "Statement / Update",
       "companies": [
         "Meta"
+      ],
+      "locations": [],
+      "amounts": [],
+      "confidence": 2,
+      "is_high_confidence": false
+    },
+    {
+      "id": "022a9ed55acb0b",
+      "title": "Google gives Googlebook OS some much-needed attention in big December update",
+      "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+      "source": "Ars Technica",
+      "source_cat": "Tech News",
+      "date": "2026-12-03",
+      "summary": "Google is addressing several notable pain points in its new laptop OS.",
+      "finding_type": "Statement / Update",
+      "companies": [
+        "Google"
       ],
       "locations": [],
       "amounts": [],
@@ -1513,25 +1598,6 @@
       "is_high_confidence": true
     },
     {
-      "id": "01835a3d8dd953",
-      "title": "Google announces $17 billion Columbia County data center investment - WFXG",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaTlpZE1lU2tQVUxmSnFweHpBVkYzT0FVdlVBeVY0YWhUM1Q1QzN0UnItaWJIN3A1VzBxY0hfUnFYUkZCWnk2TWI5eVpnWmRxZmk0TUJiSmxuOEpncHFDSmltd0p5RkFmYlJTTU9LUTFsbzNjODQzVzF4YXdUWWxrdmJ4X0wyc0xmTFo3TmtwT2M1b0cyYlZLSUg0dDk0dWo5Ni1rX3VVenRXZW5RZVBBcXQxSUpIYmtQQUFteVY5ZDhWWXp6eHUxMHFFUTBsTGRPQjNMbmxaY2J6NnNWMHFoUA?oc=5",
-      "source": "GNews: data center announce invest",
-      "source_cat": "Announcement",
-      "date": "2026-12-02",
-      "summary": "Google announces $17 billion Columbia County data center investment &nbsp;&nbsp; WFXG",
-      "finding_type": "New Project",
-      "companies": [
-        "Google"
-      ],
-      "locations": [],
-      "amounts": [
-        "$17 billion"
-      ],
-      "confidence": 9,
-      "is_high_confidence": true
-    },
-    {
       "id": "ba0fc088a54c92",
       "title": "Google announced a $17 billion data center campus near Augusta, Georgia - Quartz",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zak5xdWFLM1QtTlZoclQ3MGp2blBiMTV1dUVKaktaQl94SndabGRRQ0J5VzRPemctcU9pVTMyZUM3bUtGX0pPMnNoOUpfRjhKeFllbTZ3SDNvUzBNTnpOb18xLUhZZVZGcU5J?oc=5",
@@ -1593,13 +1659,34 @@
       "is_high_confidence": true
     },
     {
-      "id": "3ffb3a815c3b75",
-      "title": "Google Invests $17 Billion in Georgia Data Center Campus - Bloomberg.com",
+      "id": "e44dd806ff6381",
+      "title": "Google is investing $17 billion in a new data center campus in Georgia - UA.NEWS",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaFhDazQ0OVRCYkFBN29zSG1hWm1EVmtCTUo4cjZBMXJYMnNZci1ZNUl0eGF5RGhuSl81dnljZk5kMkpVVDVrd3RyRDNuSDVDaE5fT0pfQUYxanVzQmVpX3p0aWhKTnZYR0FhVnp6ekRORVVjTThXT2Vac25KZ0JZOFR5Z3E2eFB5Wk1ST2xEMGhZdUJ6VW9N?oc=5",
+      "source": "GNews: data center announce invest",
+      "source_cat": "Announcement",
+      "date": "2026-12-02",
+      "summary": "Google is investing $17 billion in a new data center campus in Georgia &nbsp;&nbsp; UA.NEWS",
+      "finding_type": "New Project",
+      "companies": [
+        "Google"
+      ],
+      "locations": [
+        "Georgia"
+      ],
+      "amounts": [
+        "$17 billion"
+      ],
+      "confidence": 9,
+      "is_high_confidence": true
+    },
+    {
+      "id": "cb1e1e3e7b857e",
+      "title": "Google Investing $17 Billion in New Georgia Data Center Campus - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXp6RGdoT2RmU3BoLVhHMnliMEkyYmR6RjZRSkZQQTQ4bjFfNTViQ3dYdGxRNUhPOXZPOW5GVWxlajR3bnl0Y0QyQnZBaXhPZ0JRa2NvTElScF84OEk4UHdBR3hkS3pSeWMyMk91V0dDakVBY25Zb2Zfd1FCeGpCeHBURHVtU1NYYXNRZ083M21nckk1MEZKVnVtMlpIOXd6Uklxb3pfcjZmamJxZXRUNVd3?oc=5",
       "source": "GNews: Google Alphabet data center",
       "source_cat": "Company",
       "date": "2026-12-02",
-      "summary": "Google Invests $17 Billion in Georgia Data Center Campus &nbsp;&nbsp; Bloomberg.com",
+      "summary": "Google Investing $17 Billion in New Georgia Data Center Campus &nbsp;&nbsp; Bloomberg.com",
       "finding_type": "New Project",
       "companies": [
         "Google"
@@ -1654,27 +1741,6 @@
       "is_high_confidence": true
     },
     {
-      "id": "e44dd806ff6381",
-      "title": "Google is investing $17 billion in a new data center campus in Georgia - UA.NEWS",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaFhDazQ0OVRCYkFBN29zSG1hWm1EVmtCTUo4cjZBMXJYMnNZci1ZNUl0eGF5RGhuSl81dnljZk5kMkpVVDVrd3RyRDNuSDVDaE5fT0pfQUYxanVzQmVpX3p0aWhKTnZYR0FhVnp6ekRORVVjTThXT2Vac25KZ0JZOFR5Z3E2eFB5Wk1ST2xEMGhZdUJ6VW9N?oc=5",
-      "source": "GNews: Google Alphabet data center",
-      "source_cat": "Company",
-      "date": "2026-12-02",
-      "summary": "Google is investing $17 billion in a new data center campus in Georgia &nbsp;&nbsp; UA.NEWS",
-      "finding_type": "New Project",
-      "companies": [
-        "Google"
-      ],
-      "locations": [
-        "Georgia"
-      ],
-      "amounts": [
-        "$17 billion"
-      ],
-      "confidence": 9,
-      "is_high_confidence": true
-    },
-    {
       "id": "a376bcf34b6cb6",
       "title": "Google announces $17 billion data center campus for Columbia County - Post and Courier",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPOUFkX2pfMHZybjVnOU1NX0lqYW41dHF0WlZwSm9iUEpKV2JpV0Yzc3NQYUtMb05QZlVVTG0yLUtBNGQwcThPUWZjRGFPLW95RC1zUklEVThWUmg3NFN4QnFuLWNLM0tOUWxiYkdTU1dRQm5UVTN2c3RQb0lUV1dRaTJyWHdJVENwd3lJVF9JNVNGcWN4bG5Rak5KY1BFeXMxVkpCbjM0Y2ZIYkFpSFZ6TFJVQ2F4QW1KZEFSdk1NX3ZhemZ3VHgzVzRXS3NUU0JJSTJWR0p5RGJwc2NXQjU4UUhmWXVQY1YyVERMaUNR?oc=5",
@@ -1715,13 +1781,13 @@
       "is_high_confidence": true
     },
     {
-      "id": "cb1e1e3e7b857e",
-      "title": "Google Investing $17 Billion in New Georgia Data Center Campus - Bloomberg.com",
+      "id": "3ffb3a815c3b75",
+      "title": "Google Invests $17 Billion in Georgia Data Center Campus - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXp6RGdoT2RmU3BoLVhHMnliMEkyYmR6RjZRSkZQQTQ4bjFfNTViQ3dYdGxRNUhPOXZPOW5GVWxlajR3bnl0Y0QyQnZBaXhPZ0JRa2NvTElScF84OEk4UHdBR3hkS3pSeWMyMk91V0dDakVBY25Zb2Zfd1FCeGpCeHBURHVtU1NYYXNRZ083M21nckk1MEZKVnVtMlpIOXd6Uklxb3pfcjZmamJxZXRUNVd3?oc=5",
       "source": "GNews: Google Alphabet data center",
       "source_cat": "Company",
       "date": "2026-12-02",
-      "summary": "Google Investing $17 Billion in New Georgia Data Center Campus &nbsp;&nbsp; Bloomberg.com",
+      "summary": "Google Invests $17 Billion in Georgia Data Center Campus &nbsp;&nbsp; Bloomberg.com",
       "finding_type": "New Project",
       "companies": [
         "Google"
@@ -1793,8 +1859,8 @@
         "Georgia"
       ],
       "amounts": [
-        "$15 Million",
-        "$17 Billion"
+        "$17 Billion",
+        "$15 Million"
       ],
       "confidence": 8,
       "is_high_confidence": true
@@ -3766,8 +3832,8 @@
         "Georgia"
       ],
       "amounts": [
-        "$17B",
-        "$15M"
+        "$15M",
+        "$17B"
       ],
       "confidence": 7,
       "is_high_confidence": true
@@ -10296,69 +10362,6 @@
         "Microsoft"
       ],
       "locations": [],
-      "amounts": [],
-      "confidence": 2,
-      "is_high_confidence": false
-    },
-    {
-      "id": "96e5a2b73585ab",
-      "title": "Developer Westend Real Assets buys two data centers in Hamburg",
-      "url": "https://www.datacenterdynamics.com/en/news/developer-westend-real-assets-buys-two-data-centers-in-hamburg/",
-      "source": "DataCenterDynamics",
-      "source_cat": "DC Specialist",
-      "date": "2026-11-14",
-      "summary": "The facilities were acquired from private equity firm Deutsche Beteiligungs",
-      "finding_type": "Statement / Update",
-      "companies": [],
-      "locations": [],
-      "amounts": [],
-      "confidence": 2,
-      "is_high_confidence": false
-    },
-    {
-      "id": "329284c4463f87",
-      "title": "European Union offers to build data center for Moldova",
-      "url": "https://www.datacenterdynamics.com/en/news/european-union-offers-to-build-data-center-for-moldova/",
-      "source": "DataCenterDynamics",
-      "source_cat": "DC Specialist",
-      "date": "2026-11-14",
-      "summary": "The facility would help to protect the personal data of Moldovan citizens from cyberattacks",
-      "finding_type": "Statement / Update",
-      "companies": [],
-      "locations": [],
-      "amounts": [],
-      "confidence": 2,
-      "is_high_confidence": false
-    },
-    {
-      "id": "62e918e2256981",
-      "title": "Sponsored: When the pressure heats up, what really cools servers down?",
-      "url": "https://www.datacenterdynamics.com/en/marketwatch/when-the-pressure-heats-up-what-really-cools-servers-down/",
-      "source": "DataCenterDynamics",
-      "source_cat": "DC Specialist",
-      "date": "2026-11-14",
-      "summary": "Demand is leading to cooling constraints across the data center. Joint ventures and more sustainable chillers could provide the long-term answer",
-      "finding_type": "Statement / Update",
-      "companies": [],
-      "locations": [],
-      "amounts": [],
-      "confidence": 2,
-      "is_high_confidence": false
-    },
-    {
-      "id": "c261245cc7f267",
-      "title": "NTT Docomo to pilot data center heat-reuse for on-shore shrimp farm in Japan",
-      "url": "https://www.datacenterdynamics.com/en/news/ntt-docomo-to-pilot-data-center-heat-reuse-for-on-shore-shrimp-farm-in-japan/",
-      "source": "DataCenterDynamics",
-      "source_cat": "DC Specialist",
-      "date": "2026-11-14",
-      "summary": "Part of Tokyo city initiative to find uses for data center heat",
-      "finding_type": "Statement / Update",
-      "companies": [],
-      "locations": [
-        "Japan",
-        "Tokyo"
-      ],
       "amounts": [],
       "confidence": 2,
       "is_high_confidence": false
