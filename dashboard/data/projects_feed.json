@@ -1,11 +1,28 @@
 {
-  "last_updated": "2026-12-08T17:46:58.984090+00:00",
+  "last_updated": "2026-12-09T03:21:18.227254+00:00",
   "finding_count": 600,
-  "new_project_count": 84,
-  "cancellation_count": 19,
+  "new_project_count": 85,
+  "cancellation_count": 20,
   "sec_filing_count": 1,
-  "high_confidence_count": 146,
+  "high_confidence_count": 148,
   "findings": [
+    {
+      "id": "db1dba9f9cda7a",
+      "title": "DOJ links Megaspeed to multibillion-dollar Nvidia-chip smuggling scheme",
+      "url": "https://siliconangle.com/2026/12/08/doj-links-megaspeed-to-multibillion-dollar-nvidia-chip-smuggling-scheme/",
+      "source": "SiliconAngle",
+      "source_cat": "Tech Analysis",
+      "date": "2026-12-09",
+      "summary": "The Department of Justice today unsealed a superseding indictment charging three men over their alleged involvement in a multibillion-dollar scheme to illegally divert computer servers containing Nvidia Corp. artificial intelligence chips to China. Following in the slipstream of a scandal that has seen Nvidia Chief Executive Jensen Huang grilled by Congress for his extramarital affair [&#8230;] \n The post  DOJ links Megaspeed to multibillion-dollar Nvidia-chip smuggling scheme  appeared first on",
+      "finding_type": "Statement / Update",
+      "companies": [
+        "NVIDIA"
+      ],
+      "locations": [],
+      "amounts": [],
+      "confidence": 3,
+      "is_high_confidence": false
+    },
     {
       "id": "e587eef174858f",
       "title": "Jeff Bezos’ Blue Origin raises $10B+ in first outside funding round",
@@ -20,10 +37,30 @@
       ],
       "locations": [],
       "amounts": [
-        "$10B",
-        "$10 billion"
+        "$10 billion",
+        "$10B"
       ],
       "confidence": 7,
+      "is_high_confidence": true
+    },
+    {
+      "id": "a638e4b24cba68",
+      "title": "AI agent safety startup White Circle closes $60M investment",
+      "url": "https://siliconangle.com/2026/12/08/ai-agent-safety-startup-white-circle-closes-60m-investment/",
+      "source": "SiliconAngle",
+      "source_cat": "Tech Analysis",
+      "date": "2026-12-08",
+      "summary": "White Circle PBC today announced that it has closed a $60 million funding round led by DST Global Partners. The investment firm was joined by BOND, QuantumLight and several returning backers. The raise follows a March seed round that included contributions from executives at OpenAI Group PBC, Mistral AI SA and other tech firms. White [&#8230;] \n The post  AI agent safety startup White Circle closes $60M investment  appeared first on  SiliconANGLE .",
+      "finding_type": "New Project",
+      "companies": [
+        "OpenAI"
+      ],
+      "locations": [],
+      "amounts": [
+        "$60M",
+        "$60 million"
+      ],
+      "confidence": 6,
       "is_high_confidence": true
     },
     {
@@ -108,6 +145,23 @@
       "finding_type": "Statement / Update",
       "companies": [
         "Amazon"
+      ],
+      "locations": [],
+      "amounts": [],
+      "confidence": 3,
+      "is_high_confidence": false
+    },
+    {
+      "id": "393da7e2eb7e46",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "source": "Ars Technica",
+      "source_cat": "Tech News",
+      "date": "2026-12-08",
+      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "finding_type": "Cancellation / Pause",
+      "companies": [
+        "Microsoft"
       ],
       "locations": [],
       "amounts": [],
@@ -232,6 +286,40 @@
       "is_high_confidence": false
     },
     {
+      "id": "e53b94c6e882a7",
+      "title": "Meta launches Muse Ember 1.1 with major efficiency improvements",
+      "url": "https://siliconangle.com/2026/12/08/meta-launches-muse-ember-1-1-with-major-efficiency-improvements/",
+      "source": "SiliconAngle",
+      "source_cat": "Tech Analysis",
+      "date": "2026-12-08",
+      "summary": "Meta Platforms Inc. today released Muse Ember 1.1, an artificial intelligence model optimized for cost-sensitive tasks. The algorithm is designed to be used alongside a more capable frontier model. According to Meta, the frontier model can develop a plan for carrying out a task and assign the individual steps to AI agents powered by Muse [&#8230;] \n The post  Meta launches Muse Ember 1.1 with major efficiency improvements  appeared first on  SiliconANGLE .",
+      "finding_type": "Statement / Update",
+      "companies": [
+        "Meta"
+      ],
+      "locations": [],
+      "amounts": [],
+      "confidence": 2,
+      "is_high_confidence": false
+    },
+    {
+      "id": "64c0c5130f4643",
+      "title": "Google’s Nano Banana 3 image model launches with more precise editing tools",
+      "url": "https://siliconangle.com/2026/12/08/googles-nano-banana-3-launches-with-more-precise-editing-tools/",
+      "source": "SiliconAngle",
+      "source_cat": "Tech Analysis",
+      "date": "2026-12-08",
+      "summary": "Google LLC today made Nano Banana 3, the most advanced version of its image generation model, available in the Gemini application, through Google Search and also its Workspace apps for Google AI Pro and Ultra subscribers. Nano Banana 3 is quite a significant upgrade, introducing a revamped editing process that allows users to tweak almost [&#8230;] \n The post  Google&#8217;s Nano Banana 3 image model launches with more precise editing tools  appeared first on  SiliconANGLE .",
+      "finding_type": "Statement / Update",
+      "companies": [
+        "Google"
+      ],
+      "locations": [],
+      "amounts": [],
+      "confidence": 2,
+      "is_high_confidence": false
+    },
+    {
       "id": "02b756760a9b8f",
       "title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium",
       "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
@@ -245,6 +333,76 @@
         "NVIDIA",
         "OpenAI"
       ],
+      "locations": [],
+      "amounts": [],
+      "confidence": 2,
+      "is_high_confidence": false
+    },
+    {
+      "id": "092fe26e5f58f3",
+      "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+      "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+      "source": "Ars Technica",
+      "source_cat": "Tech News",
+      "date": "2026-12-08",
+      "summary": "Microsoft hands migration control to IT administrators.",
+      "finding_type": "Statement / Update",
+      "companies": [
+        "Microsoft"
+      ],
+      "locations": [],
+      "amounts": [],
+      "confidence": 2,
+      "is_high_confidence": false
+    },
+    {
+      "id": "e7a44d1f9d9371",
+      "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+      "source": "Ars Technica",
+      "source_cat": "Tech News",
+      "date": "2026-12-08",
+      "summary": "Utah gambling ban survives despite lawsuits filed by Kalshi and US government.",
+      "finding_type": "Statement / Update",
+      "companies": [
+        "Amazon"
+      ],
+      "locations": [
+        "Utah"
+      ],
+      "amounts": [],
+      "confidence": 2,
+      "is_high_confidence": false
+    },
+    {
+      "id": "390f6175c84bff",
+      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+      "source": "Ars Technica",
+      "source_cat": "Tech News",
+      "date": "2026-12-08",
+      "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+      "finding_type": "Statement / Update",
+      "companies": [
+        "Amazon"
+      ],
+      "locations": [
+        "Texas"
+      ],
+      "amounts": [],
+      "confidence": 2,
+      "is_high_confidence": false
+    },
+    {
+      "id": "9b890d62d306bd",
+      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+      "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+      "source": "Ars Technica",
+      "source_cat": "Tech News",
+      "date": "2026-12-08",
+      "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+      "finding_type": "Statement / Update",
+      "companies": [],
       "locations": [],
       "amounts": [],
       "confidence": 2,
@@ -422,6 +580,25 @@
         "$17 Billion"
       ],
       "confidence": 9,
+      "is_high_confidence": true
+    },
+    {
+      "id": "8ed867ca6ada77",
+      "title": "Google is investing $17 billion in Columbia County. What to know - The Augusta Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbnZCVzhkdHlTWXNleS02V1FLanY2d1NZbEhoNk9tYVlhdU8yUHVwXzBLcUlZYTRmcjdWY0VHU0U3NHNuTTJqMTF6LWt3ano3aXhKTkVZcWxUWXFCaExBWlh6eXFvWng1OGtuRTZreTZmY1JrZlpfMm9waFhBTm5VX0Zab09QZkczcGZrNl9fZTFsb1pvNmVhZm85UF9lbEJsNFdQLVZ6YndaWlB5RXB5dDN3bnFEVG5laTBVdTd0X2IzWXVSTUZsckxNSWM?oc=5",
+      "source": "GNews: data center announce invest",
+      "source_cat": "Announcement",
+      "date": "2026-12-07",
+      "summary": "Google is investing $17 billion in Columbia County. What to know &nbsp;&nbsp; The Augusta Chronicle",
+      "finding_type": "New Project",
+      "companies": [
+        "Google"
+      ],
+      "locations": [],
+      "amounts": [
+        "$17 billion"
+      ],
+      "confidence": 7,
       "is_high_confidence": true
     },
     {
@@ -956,25 +1133,6 @@
       "amounts": [],
       "confidence": 1,
       "is_high_confidence": false
-    },
-    {
-      "id": "01835a3d8dd953",
-      "title": "Google announces $17 billion Columbia County data center investment - WFXG",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaTlpZE1lU2tQVUxmSnFweHpBVkYzT0FVdlVBeVY0YWhUM1Q1QzN0UnItaWJIN3A1VzBxY0hfUnFYUkZCWnk2TWI5eVpnWmRxZmk0TUJiSmxuOEpncHFDSmltd0p5RkFmYlJTTU9LUTFsbzNjODQzVzF4YXdUWWxrdmJ4X0wyc0xmTFo3TmtwT2M1b0cyYlZLSUg0dDk0dWo5Ni1rX3VVenRXZW5RZVBBcXQxSUpIYmtQQUFteVY5ZDhWWXp6eHUxMHFFUTBsTGRPQjNMbmxaY2J6NnNWMHFoUA?oc=5",
-      "source": "GNews: data center announce invest",
-      "source_cat": "Announcement",
-      "date": "2026-12-06",
-      "summary": "Google announces $17 billion Columbia County data center investment &nbsp;&nbsp; WFXG",
-      "finding_type": "New Project",
-      "companies": [
-        "Google"
-      ],
-      "locations": [],
-      "amounts": [
-        "$17 billion"
-      ],
-      "confidence": 9,
-      "is_high_confidence": true
     },
     {
       "id": "dead44ec2a0f8d",
@@ -2583,13 +2741,32 @@
       "is_high_confidence": true
     },
     {
-      "id": "3ffb3a815c3b75",
-      "title": "Google Invests $17 Billion in Georgia Data Center Campus - Bloomberg.com",
+      "id": "01835a3d8dd953",
+      "title": "Google announces $17 billion Columbia County data center investment - WFXG",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaTlpZE1lU2tQVUxmSnFweHpBVkYzT0FVdlVBeVY0YWhUM1Q1QzN0UnItaWJIN3A1VzBxY0hfUnFYUkZCWnk2TWI5eVpnWmRxZmk0TUJiSmxuOEpncHFDSmltd0p5RkFmYlJTTU9LUTFsbzNjODQzVzF4YXdUWWxrdmJ4X0wyc0xmTFo3TmtwT2M1b0cyYlZLSUg0dDk0dWo5Ni1rX3VVenRXZW5RZVBBcXQxSUpIYmtQQUFteVY5ZDhWWXp6eHUxMHFFUTBsTGRPQjNMbmxaY2J6NnNWMHFoUA?oc=5",
+      "source": "GNews: data center announce invest",
+      "source_cat": "Announcement",
+      "date": "2026-12-02",
+      "summary": "Google announces $17 billion Columbia County data center investment &nbsp;&nbsp; WFXG",
+      "finding_type": "New Project",
+      "companies": [
+        "Google"
+      ],
+      "locations": [],
+      "amounts": [
+        "$17 billion"
+      ],
+      "confidence": 9,
+      "is_high_confidence": true
+    },
+    {
+      "id": "aaef9587e9eaee",
+      "title": "Google Invests $17 Billion in Georgia Data Center Campus - Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXp6RGdoT2RmU3BoLVhHMnliMEkyYmR6RjZRSkZQQTQ4bjFfNTViQ3dYdGxRNUhPOXZPOW5GVWxlajR3bnl0Y0QyQnZBaXhPZ0JRa2NvTElScF84OEk4UHdBR3hkS3pSeWMyMk91V0dDakVBY25Zb2Zfd1FCeGpCeHBURHVtU1NYYXNRZ083M21nckk1MEZKVnVtMlpIOXd6Uklxb3pfcjZmamJxZXRUNVd3?oc=5",
       "source": "GNews: Google Alphabet data center",
       "source_cat": "Company",
       "date": "2026-12-02",
-      "summary": "Google Invests $17 Billion in Georgia Data Center Campus &nbsp;&nbsp; Bloomberg.com",
+      "summary": "Google Invests $17 Billion in Georgia Data Center Campus &nbsp;&nbsp; Bloomberg",
       "finding_type": "New Project",
       "companies": [
         "Google"
@@ -2644,13 +2821,13 @@
       "is_high_confidence": true
     },
     {
-      "id": "aaef9587e9eaee",
-      "title": "Google Invests $17 Billion in Georgia Data Center Campus - Bloomberg",
+      "id": "3ffb3a815c3b75",
+      "title": "Google Invests $17 Billion in Georgia Data Center Campus - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXp6RGdoT2RmU3BoLVhHMnliMEkyYmR6RjZRSkZQQTQ4bjFfNTViQ3dYdGxRNUhPOXZPOW5GVWxlajR3bnl0Y0QyQnZBaXhPZ0JRa2NvTElScF84OEk4UHdBR3hkS3pSeWMyMk91V0dDakVBY25Zb2Zfd1FCeGpCeHBURHVtU1NYYXNRZ083M21nckk1MEZKVnVtMlpIOXd6Uklxb3pfcjZmamJxZXRUNVd3?oc=5",
       "source": "GNews: Google Alphabet data center",
       "source_cat": "Company",
       "date": "2026-12-02",
-      "summary": "Google Invests $17 Billion in Georgia Data Center Campus &nbsp;&nbsp; Bloomberg",
+      "summary": "Google Invests $17 Billion in Georgia Data Center Campus &nbsp;&nbsp; Bloomberg.com",
       "finding_type": "New Project",
       "companies": [
         "Google"
@@ -3003,8 +3180,8 @@
         "Georgia"
       ],
       "amounts": [
-        "$17B",
-        "$15M"
+        "$15M",
+        "$17B"
       ],
       "confidence": 7,
       "is_high_confidence": true
@@ -7107,21 +7284,6 @@
       "is_high_confidence": true
     },
     {
-      "id": "e554ca9fbf9d4e",
-      "title": "SEC 8-K: Unknown filer",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=&type=8-K&dateb=&owner=include&count=10",
-      "source": "SEC EDGAR (official filing)",
-      "source_cat": "SEC Filing",
-      "date": "2026-11-23",
-      "summary": "Official 8-K filing by Unknown filer. Period: .",
-      "finding_type": "SEC Filing",
-      "companies": [],
-      "locations": [],
-      "amounts": [],
-      "confidence": 7,
-      "is_high_confidence": true
-    },
-    {
       "id": "46436a45a7ecc4",
       "title": "SpaceX Plans $74 Billion Investment to Build Data Centers in Texas and Arizona - The New York Times",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50Ym5PVmtVcmozcmwzTDBvSVZuSUVuanV6R3FNY0lrQm5GZ3pYZk1TQThWd2xERm9xUWs0NEdpTnpmSEFsOG9NT1hxdHVOb2xUSVNjeWhCckR3eGxoLTlSN2VyTV9EQXJ5VDJsM3Vxalp2NF9oTFE?oc=5",
@@ -7139,6 +7301,21 @@
       "amounts": [
         "$74 Billion"
       ],
+      "confidence": 7,
+      "is_high_confidence": true
+    },
+    {
+      "id": "e554ca9fbf9d4e",
+      "title": "SEC 8-K: Unknown filer",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=&type=8-K&dateb=&owner=include&count=10",
+      "source": "SEC EDGAR (official filing)",
+      "source_cat": "SEC Filing",
+      "date": "2026-11-23",
+      "summary": "Official 8-K filing by Unknown filer. Period: .",
+      "finding_type": "SEC Filing",
+      "companies": [],
+      "locations": [],
+      "amounts": [],
       "confidence": 7,
       "is_high_confidence": true
     },
@@ -10207,178 +10384,6 @@
       ],
       "amounts": [],
       "confidence": 3,
-      "is_high_confidence": false
-    },
-    {
-      "id": "e17e843e9a615e",
-      "title": "Ignite 2026: Building the frontier ecosystem",
-      "url": "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/",
-      "source": "Microsoft IR Blog",
-      "source_cat": "Company IR",
-      "date": "2026-11-17",
-      "summary": "Satya Nadella, Microsoft Chairman and CEO, delivered the opening keynote at Ignite in San Francisco this morning. Here is an edited version of his remarks. This week is about two things: First is how we capitalize on new capabilities that are growing exponentially. And second is how do we build the capability to deal with... \n The post  Ignite 2026: Building the frontier ecosystem  appeared first on  The Official Microsoft Blog .",
-      "finding_type": "Statement / Update",
-      "companies": [
-        "Microsoft"
-      ],
-      "locations": [],
-      "amounts": [],
-      "confidence": 2,
-      "is_high_confidence": false
-    },
-    {
-      "id": "e551dc404eb45d",
-      "title": "Muse Is Now Available in Australia: The World’s First Personal AI Agent Built for Everyone",
-      "url": "https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/",
-      "source": "Meta Newsroom",
-      "source_cat": "Company IR",
-      "date": "2026-11-17",
-      "summary": "Muse is available in Australia from today, with local connector experiences across creativity, shopping, property, fitness and entertainment rolling out progressively. \n The post  Muse Is Now Available in Australia: The World’s First Personal AI Agent Built for Everyone  appeared first on  Meta Newsroom .",
-      "finding_type": "Statement / Update",
-      "companies": [
-        "Meta"
-      ],
-      "locations": [
-        "Australia"
-      ],
-      "amounts": [],
-      "confidence": 2,
-      "is_high_confidence": false
-    },
-    {
-      "id": "965339f2a94d69",
-      "title": "An Update on the Content We Recommend on Instagram in India",
-      "url": "https://about.fb.com/news/2026/11/an-update-on-the-content-we-recommend-on-instagram-in-india/",
-      "source": "Meta Newsroom",
-      "source_cat": "Company IR",
-      "date": "2026-11-17",
-      "summary": "We've strengthened the default protections behind what Instagram recommends in India to reduce unwanted content and improve people’s experience on Instagram. This work has been guided by what our users told us they want from their recommendations. \n The post  An Update on the Content We Recommend on Instagram in India  appeared first on  Meta Newsroom .",
-      "finding_type": "Statement / Update",
-      "companies": [
-        "Meta"
-      ],
-      "locations": [
-        "India"
-      ],
-      "amounts": [],
-      "confidence": 2,
-      "is_high_confidence": false
-    },
-    {
-      "id": "349408f88951f8",
-      "title": "Introducing Direct: An App Just for Messaging",
-      "url": "https://about.fb.com/news/2026/11/introducing-direct-an-app-just-for-messaging/",
-      "source": "Meta Newsroom",
-      "source_cat": "Company IR",
-      "date": "2026-11-17",
-      "summary": "Today, we're introducing Direct, a new messaging app brought to you by Instagram for chatting one-on-one or in groups with friends and family.  \n The post  Introducing Direct: An App Just for Messaging  appeared first on  Meta Newsroom .",
-      "finding_type": "Statement / Update",
-      "companies": [
-        "Meta"
-      ],
-      "locations": [],
-      "amounts": [],
-      "confidence": 2,
-      "is_high_confidence": false
-    },
-    {
-      "id": "1e0d37239a6f13",
-      "title": "ReNew Energy announces investments worth Rs 800 billion in Andhra Pradesh with largest share dedicated to building hyperscale data centre - tele.net",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNN0pxTXJqbG00ZnR4cmpwUkREN2VyM1JmZXVNVl9LNDhHOTZQd2JLM0J0b1FDRnREQTJjb2N6aVhnNE9XZThhdHNHQ2haU0tCVVRyLWRyeVljVW1WRDA4bFdSaG1jb0tPZjFkMVo0aHpfc3laeElkbmg3NF9VamVaOEVYUkRVM0IyekdZUnpCdEtlVlUxTG44eVdPV01ha0d0TWNMU1ptRW5TaFRZaDlDUEtNRnB6bi1NZzROZUFjSXJUSTVJYXlObmhCQnJlOWRVVWZOTmxySHNDdUNIUGJyaHROeDluTUFBbU5OMVNwVUVPRmpoWUh0WUw0cHh0MUttbnBJYWhILUlGSkdT?oc=5",
-      "source": "GNews: data center announce invest",
-      "source_cat": "Announcement",
-      "date": "2026-11-17",
-      "summary": "ReNew Energy announces investments worth Rs 800 billion in Andhra Pradesh with largest share dedicated to building hyperscale data centre &nbsp;&nbsp; tele.net",
-      "finding_type": "New Project",
-      "companies": [],
-      "locations": [],
-      "amounts": [],
-      "confidence": 2,
-      "is_high_confidence": false
-    },
-    {
-      "id": "84bdfb643e7bf7",
-      "title": "Read the EmbeddingGemma 2 technical report.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2-technical-report/",
-      "source": "Google Blog",
-      "source_cat": "Company IR",
-      "date": "2026-11-17",
-      "summary": "The Google EmbeddingGemma 2 technical report details our new multimodal model, covering its unified vector space and compact design. Read the report.",
-      "finding_type": "Statement / Update",
-      "companies": [
-        "Google"
-      ],
-      "locations": [],
-      "amounts": [],
-      "confidence": 2,
-      "is_high_confidence": false
-    },
-    {
-      "id": "ced9430ff9ab02",
-      "title": "10 states team up with Google on free AI training",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/grow-with-google/ai-training-state-partnerships/",
-      "source": "Google Blog",
-      "source_cat": "Company IR",
-      "date": "2026-11-17",
-      "summary": "Two people work on a computer",
-      "finding_type": "Statement / Update",
-      "companies": [
-        "Google"
-      ],
-      "locations": [],
-      "amounts": [],
-      "confidence": 2,
-      "is_high_confidence": false
-    },
-    {
-      "id": "bf3ac2a85364e8",
-      "title": "Temporary threads are now available in AI Mode in Search.",
-      "url": "https://blog.google/products-and-platforms/products/search/temporary-threads-ai-mode/",
-      "source": "Google Blog",
-      "source_cat": "Company IR",
-      "date": "2026-11-17",
-      "summary": "Google AI Mode now offers temporary threads for private searches. Keep your history clean and avoid personalization. Try this new feature today.",
-      "finding_type": "Statement / Update",
-      "companies": [
-        "Google"
-      ],
-      "locations": [],
-      "amounts": [],
-      "confidence": 2,
-      "is_high_confidence": false
-    },
-    {
-      "id": "f71bc0846a1fa5",
-      "title": "From easier entry to smarter savings, here’s what’s new in Google Home.",
-      "url": "https://blog.google/products-and-platforms/devices/google-nest/google-home-updates-november-2026/",
-      "source": "Google Blog",
-      "source_cat": "Company IR",
-      "date": "2026-11-17",
-      "summary": "Google Home updates bring keyless entry, smarter audio alerts, and faster Gemini performance. See what’s new in the November 2026 update.",
-      "finding_type": "Statement / Update",
-      "companies": [
-        "Google"
-      ],
-      "locations": [],
-      "amounts": [],
-      "confidence": 2,
-      "is_high_confidence": false
-    },
-    {
-      "id": "9b9f4d554dc7c5",
-      "title": "Google Wallet is now available on iOS in the U.S.",
-      "url": "https://blog.google/products-and-platforms/platforms/google-pay/wallet-available-ios-united-states/",
-      "source": "Google Blog",
-      "source_cat": "Company IR",
-      "date": "2026-11-17",
-      "summary": "Google Wallet is now available on iOS in the U.S. Manage your tickets, boarding passes, and receipts in one secure hub. Get the details.",
-      "finding_type": "Statement / Update",
-      "companies": [
-        "Google"
-      ],
-      "locations": [],
-      "amounts": [],
-      "confidence": 2,
       "is_high_confidence": false
     }
   ]
